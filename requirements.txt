@@ -1,0 +1,2 @@
+# ATES yalnizca Python standart kutuphanesi kullanir - kurulum gerekmez.
+# (ATES uses only the Python standard library - nothing to install.)

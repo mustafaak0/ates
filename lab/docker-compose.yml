@@ -1,0 +1,9 @@
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    container_name: ates-target
+    ports:
+      # Sadece kendi makinenden erisim icin 127.0.0.1'e bagliyoruz.
+      # (Bound to localhost only - Juice Shop is intentionally vulnerable.)
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
